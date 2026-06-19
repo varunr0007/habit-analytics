@@ -1,0 +1,41 @@
+HABIT ANALYTICS REPORT
+==================================================
+
+Dataset Overview:
+  Habits Tracked: 10
+  Days Analyzed: 31
+  Total Possible Completions: 310
+  Actual Completions: 208
+  Overall Completion Rate: 67.1%
+
+Top Performers:
+  1. Walk 10k steps       - 87.1% (27/31 days)
+  2. Read 30 mins         - 83.9% (26/31 days)
+  3. Meditate             - 83.9% (26/31 days)
+
+Needs Improvement:
+  1. Cold Shower          - 54.8% (17/31 days)
+  2. Wake up 6 AM         - 45.2% (14/31 days)
+  3. No Sugar             - 38.7% (12/31 days)
+
+Streak Analysis:
+  Longest Streak: 16 days (Walk 10k steps)
+  Average Longest Streak: 6.9 days
+
+Day-of-Week Patterns:
+  Best Day:  Tuesday (80.0%)
+  Worst Day: Saturday (54.0%)
+
+Weekly Trends:
+  Week 1: 72.5%
+  Week 2: 71.4%
+  Week 3: 58.6%
+  Week 4: 62.9%
+  Week 5: 73.3%
+
+Habit Correlations (Top 3):
+  * Meditate             + Journal              : 0.55
+  * Read 30 mins         + Meditate             : 0.52
+  * Exercise             + Walk 10k steps       : 0.43
+
+Momentum Score: 50.9/100
